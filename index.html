@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link Grup WhatsApp - Tetap Waspada</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            background-image: radial-gradient(#333333 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .header {
+            margin-bottom: 40px;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #25D366;
+            text-shadow: 0 0 10px rgba(37, 211, 102, 0.5);
+        }
+
+        .header p {
+            font-size: 1.1rem;
+            color: #cccccc;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        .whatsapp-icon {
+            font-size: 4rem;
+            color: #25D366;
+            margin-bottom: 20px;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        .links-container {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .link-card {
+            background: #1a1a1a;
+            border-radius: 15px;
+            padding: 25px;
+            text-align: left;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+            border: 1px solid #333333;
+        }
+
+        .link-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+            border-color: #25D366;
+        }
+
+        .link-icon {
+            font-size: 2.5rem;
+            color: #25D366;
+            min-width: 60px;
+            text-align: center;
+        }
+
+        .link-content {
+            flex: 1;
+        }
+
+        .link-title {
+            font-size: 1.5rem;
+            margin-bottom: 8px;
+            color: #ffffff;
+        }
+
+        .link-description {
+            color: #aaaaaa;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+
+        .link-button {
+            display: inline-block;
+            background-color: #25D366;
+            color: #000000;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .link-button:hover {
+            background-color: #1da851;
+            color: #ffffff;
+            transform: scale(1.05);
+        }
+
+        .warning-box {
+            background: rgba(255, 193, 7, 0.1);
+            border-left: 5px solid #ffc107;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+            text-align: left;
+        }
+
+        .warning-box h3 {
+            color: #ffc107;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .warning-box p {
+            color: #dddddd;
+            line-height: 1.6;
+        }
+
+        .footer {
+            margin-top: 40px;
+            color: #777777;
+            font-size: 0.9rem;
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #333333;
+            width: 100%;
+        }
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .link-card {
+                flex-direction: column;
+                text-align: center;
+                gap: 15px;
+            }
+            
+            .link-icon {
+                min-width: auto;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .link-card {
+                padding: 20px;
+            }
+            
+            .link-button {
+                width: 100%;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="whatsapp-icon">
+                <i class="fab fa-whatsapp"></i>
+            </div>
+            <h1>Grup & Saluran WhatsApp</h1>
+            <p>Bergabunglah dengan grup dan saluran kami melalui link di bawah ini. Selalu waspada terhadap clone/penipuan.</p>
+        </div>
+        
+        <div class="links-container">
+            <!-- Grup WhatsApp -->
+            <div class="link-card">
+                <div class="link-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <div class="link-content">
+                    <h2 class="link-title">Grup WhatsApp</h2>
+                    <p class="link-description">Bergabunglah dengan grup WhatsApp kami untuk mendapatkan informasi terbaru dan berinteraksi dengan anggota lainnya.</p>
+                    <a href="https://chat.whatsapp.com/Kzxu8RlKTtf0wLrFhvkunV" target="_blank" class="link-button">
+                        <i class="fab fa-whatsapp"></i> Gabung Grup Sekarang
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Saluran WhatsApp -->
+            <div class="link-card">
+                <div class="link-icon">
+                    <i class="fas fa-broadcast-tower"></i>
+                </div>
+                <div class="link-content">
+                    <h2 class="link-title">Saluran WhatsApp</h2>
+                    <p class="link-description">Ikuti saluran resmi kami untuk mendapatkan update informasi langsung tanpa harus bergabung dalam grup percakapan.</p>
+                    <a href="https://whatsapp.com/channel/0029Vb5sv4mG8l5M0k9Qvc17" target="_blank" class="link-button">
+                        <i class="fab fa-whatsapp"></i> Ikuti Saluran
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Pesan Peringatan -->
+        <div class="warning-box">
+            <h3><i class="fas fa-exclamation-triangle"></i> PENTING: Hindari Clone/Penipuan</h3>
+            <p>HINDARI CLONE/PENIPUAN, TETAP WASPADA JIKA INGIN MC LIAT DULU DI DESKRIPSI GRUP AGAR TIDAK TERKENA CLONE. Selalu verifikasi keaslian grup dengan membaca deskripsi grup sebelum bergabung. Jangan tergiur dengan iming-iming yang tidak masuk akal.</p>
+        </div>
+        
+        <div class="footer">
+            <p>&copy; 2023 - Grup WhatsApp Resmi. Selalu waspada terhadap penipuan.</p>
+            <p>Halaman ini akan mengarahkan Anda ke WhatsApp untuk bergabung dengan grup/saluran.</p>
+        </div>
+    </div>
+
+    <script>
+        // Menambahkan konfirmasi sebelum membuka link
+        document.querySelectorAll('.link-button').forEach(button => {
+            button.addEventListener('click', function(e) {
+                // Untuk WhatsApp, tidak perlu konfirmasi tambahan
+                // Link langsung akan dibuka
+                console.log('Mengarahkan ke WhatsApp...');
+            });
+        });
+
+        // Efek tambahan saat halaman dimuat
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.link-card');
+            cards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                
+                setTimeout(() => {
+                    card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }, 300 + (index * 200));
+            });
+        });
+    </script>
+</body>
+</html>
